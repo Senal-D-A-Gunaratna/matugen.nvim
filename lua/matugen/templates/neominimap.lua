@@ -1,20 +1,20 @@
 return function(c, hl)
-	-- Window chrome — matches FloatBorder/NormalFloat conventions used
-	-- for other floating windows (telescope.lua, noice.lua)
+	-- Window chrome — neominimap links these to Normal/FloatBorder, so the
+	-- minimap window uses the same base colors as the editor (editor.lua)
 	hl("NeominimapBackground", { fg = c.on_surface, bg = c.surface_container })
 	hl("NeominimapBorder", { fg = c.primary, bg = c.surface_container })
 
-	-- Cursor line — matches CursorLine/CursorLineNr/SignColumn conventions
+	-- Cursor line — matches CursorLine/CursorLineNr/SignColumn/FoldColumn
 	hl("NeominimapCursorLine", { bg = c.surface_high })
 	hl("NeominimapCursorLineNr", { fg = c.primary, bold = true })
 	hl("NeominimapCursorLineSign", { fg = c.outline, bg = c.surface_high })
-	hl("NeominimapCursorLineFold", { fg = c.outline, bg = c.surface_high })
+	hl("NeominimapCursorLineFold", { fg = c.outline_variant, bg = c.surface_high })
 
 	-- Diagnostics — matches lsp.lua's severity mapping
 	hl("NeominimapErrorSign", { fg = c.error })
 	hl("NeominimapWarnSign", { fg = c.tertiary })
-	hl("NeominimapInfoSign", { fg = c.secondary_fixed_dim })
-	hl("NeominimapHintSign", { fg = c.secondary_fixed_dim })
+	hl("NeominimapInfoSign", { fg = c.secondary })
+	hl("NeominimapHintSign", { fg = c.primary })
 
 	hl("NeominimapErrorIcon", { fg = c.error })
 	hl("NeominimapWarnIcon", { fg = c.tertiary })
