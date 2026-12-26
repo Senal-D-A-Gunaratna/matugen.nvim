@@ -36,7 +36,7 @@ post_hook = "pkill -SIGUSR1 nvim"
 
 ```lua
 {
-  "Senal-D-A-Gunaratna/matugen.nvim",
+  "nerd-cat/matugen.nvim",
   lazy = false,
   priority = 1000,
   opts = {
